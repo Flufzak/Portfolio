@@ -95,4 +95,10 @@ const languageButtonClass = [
 
     updateSwitcher(customEvent.detail);
   });
+
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      void setLanguage(getStoredLanguage());
+    }
+  });
 </script>

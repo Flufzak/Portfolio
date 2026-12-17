@@ -206,4 +206,10 @@ import Button from './Button.astro';
 
     updateThemeSwitcher(customEvent.detail);
   });
+
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      applyTheme(getStoredTheme());
+    }
+  });
 </script>
