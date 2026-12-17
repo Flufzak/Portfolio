@@ -1,6 +1,5 @@
 ---
 import { t } from '../i18n';
-import Header from './Header.astro';
 
 const lightSplineUrl =
   'https://my.spline.design/light-wu3FkAEuhna1sTJ06MfLYYmS/';
@@ -11,30 +10,26 @@ const darkSplineUrl = 'https://my.spline.design/dark-DAS3eLRgi3EG1n349xFLvQlK/';
 <section
   class="full-bleed relative min-h-[82svh] overflow-hidden bg-(--background) text-(--text-primary) sm:min-h-svh"
 >
-  <div class="absolute inset-0 z-0">
-    <iframe
-      id="hero-spline"
-      src={lightSplineUrl}
-      data-light-src={lightSplineUrl}
-      data-dark-src={darkSplineUrl}
-      data-active-theme="light"
-      title="Interactief 3D-logo"
-      loading="eager"
-      allow="autoplay; fullscreen"
-      class="block h-full w-full border-0"></iframe>
-  </div>
-
-  <Header />
+  <iframe
+    id="hero-spline"
+    src={lightSplineUrl}
+    data-light-src={lightSplineUrl}
+    data-dark-src={darkSplineUrl}
+    data-active-theme="light"
+    title="Interactief 3D-logo"
+    loading="eager"
+    allow="autoplay; fullscreen"
+    class="absolute inset-0 block h-full w-full border-0"></iframe>
 
   <div
-    class="hero-content page-padding pointer-events-none absolute inset-x-0 top-[53vh] z-20 sm:top-auto sm:bottom-8 lg:bottom-12"
+    class="hero-content page-padding pointer-events-none relative z-20 pt-[max(20rem,53svh)] pb-16 sm:absolute sm:inset-x-0 sm:bottom-8 sm:py-0 lg:bottom-12"
   >
-    <div class="flex min-w-0 flex-col gap-3 pr-6 sm:gap-4">
+    <div class="flex min-w-0 flex-col gap-3 sm:gap-4 sm:pr-6">
       <div class="hero-eyebrow" data-i18n="fullStackDeveloper">
         {t('fullStackDeveloper')}
       </div>
 
-      <h1 class="hero-heading" data-i18n="hero-title">
+      <h1 class="hero-heading wrap-anywhere" data-i18n="hero-title">
         {t('hero-title')}
       </h1>
     </div>

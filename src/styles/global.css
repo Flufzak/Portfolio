@@ -194,7 +194,7 @@ body {
   }
 }
 
-@media (orientation: landscape) and (max-height: 600px) {
+@media (min-width: 640px) and (orientation: landscape) and (max-height: 600px) {
   .hero-content {
     top: auto;
     bottom: 1.5rem;
